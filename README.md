@@ -1,0 +1,1 @@
+# TA_Ningsih-Amelia_F1A224040_Pengantar-Sains-Data
